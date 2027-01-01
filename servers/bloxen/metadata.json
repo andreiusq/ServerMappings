@@ -1,0 +1,40 @@
+{
+    "id": "bloxen",
+    "name": "Bloxen",
+    "description": "Survival server about exploration, custom content and worldbuilding",
+    "addresses": [
+        "bloxen.net"
+    ],
+    "primaryAddress": "play.bloxen.net",
+    "minecraftVersions": [
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.4.1",
+    "primaryColor": "#1082DD",
+    "secondaryColor": "#36C5FF",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival",
+        "Open World"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://bloxen.net",
+    "wiki": "https://bloxen.net/wiki",
+    "compliance": {
+        "privacyPolicy": "https://bloxen.net/privacy"
+    },
+    "socials": {
+        "discord": "https://discord.gg/x53WJFX8pB"
+    },
+    "crossplay": false
+}
